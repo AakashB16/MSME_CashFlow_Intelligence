@@ -1,0 +1,45 @@
+group,kpi,formula,value,unit,population,evidence
+Distress,Loan charge-off rate,charged off / resolved loans,26.1368840641167,%,"SBA small businesses, approved FY2001-08",Observed
+Distress,Bankruptcy filing rate,filings within next year / firm-years,0.7740016776391042,%,US listed firms 1999-2018,Observed
+Distress,Bankruptcy share in sample,bankrupt / statements,6.9743589743589745,%,"Polish firms, 1-year file (sample, not population, rate)",Observed
+Liquidity,Current ratio (median),current assets / current liabilities,1.8430965027070023,x,US listed firms 2018,Observed
+Liquidity,Quick ratio (median),(current assets - inventory) / current liabilities,1.340079719054622,x,US listed firms 2018,Observed
+Liquidity,Current ratio (median),X4,1.6514,x,"Polish firms, 1-year file",Observed
+Liquidity,Working capital (median),current assets - current liabilities,74.259,USD m,US listed firms 2018,Observed
+Solvency,Debt to assets (median),total liabilities / total assets,0.5552181394878024,x,US listed firms 2018,Observed
+Solvency,Debt to equity (median),"total liabilities / equity, positive equity only",1.0853249761547894,x,US listed firms 2018,Observed
+Solvency,Interest coverage (median),X27: operating profit / financial expenses,0.9809049999999999,x,"Polish firms, 1-year file",Observed
+Profitability,Operating margin (median),EBIT / net sales,5.190000904674337,%,US listed firms 2018,Observed
+Profitability,Return on assets (median),net income / total assets,1.8352004989973376,%,US listed firms 2018,Observed
+Profitability,Revenue growth (median),sales[t]/sales[t-1] - 1,7.871949619522445,%,US listed firms 2018,Observed
+Working capital,Receivables turnover (median),net sales / receivables,6.635491047299368,x,US listed firms 2018,Observed
+Working capital,Days sales outstanding (median),365 x receivables / net sales,53.80989114596725,days,US listed firms 2018,Observed
+Working capital,Operating cycle (median),DSO + days inventory,108.85666817663576,days,US listed firms 2018,Observed
+Working capital,Cash conversion cycle,operating cycle - days payable,,days,Trade payables are not published in any selected dataset,Not measurable
+Cash inflow,Customer concentration,net billings of top 10% of customers / identified-customer billings,63.31320653515442,%,"UK online retailer, Dec 2009-Dec 2011",Observed
+Model,"ROC-AUC, SBA loan charge-off",Random Forest,0.684167402323056,0-1,Held-out test set,Predictive
+Model,"Precision-recall AUC, SBA loan charge-off",Random Forest,0.5909268271676145,0-1,Held-out test set (base rate 42.2%),Predictive
+Guardrail,"False alerts among alerts, SBA loan charge-off",1 - precision,36.849359494081405,%,Held-out test set,Predictive
+Model,"ROC-AUC, US bankruptcy next year",XGBoost,0.917300505666379,0-1,Held-out test set,Predictive
+Model,"Precision-recall AUC, US bankruptcy next year",XGBoost,0.18071852068372843,0-1,Held-out test set (base rate 1.0%),Predictive
+Guardrail,"False alerts among alerts, US bankruptcy next year",1 - precision,84.2406876790831,%,Held-out test set,Predictive
+Model,"ROC-AUC, Polish bankruptcy within 1 year",XGBoost,0.8765037241935716,0-1,Held-out test set,Predictive
+Model,"Precision-recall AUC, Polish bankruptcy within 1 year",XGBoost,0.48107237525958135,0-1,Held-out test set (base rate 7.0%),Predictive
+Guardrail,"False alerts among alerts, Polish bankruptcy within 1 year",1 - precision,68.6192468619247,%,Held-out test set,Predictive
+Business value,Losses inside the 20% of loans ranked by default risk,charged-off USD in group / all charged-off USD,13.903695049997072,%,"SBA loans approved FY2007-08, scored by a model trained on FY2001-05",Predictive
+Business value,Losses inside the 20% of loans ranked by expected loss (risk x amount),charged-off USD in group / all charged-off USD,63.17819891817844,%,"SBA loans approved FY2007-08, scored by a model trained on FY2001-05",Predictive
+Business value,Losses inside the 20% of loans ranked by loan size only,charged-off USD in group / all charged-off USD,57.165273179536825,%,"SBA loans approved FY2007-08, scored by a model trained on FY2001-05",Predictive
+Experiment,Cash-shortfall incidence: absolute effect of microcredit access,treatment - control,0.365113648051014,pp,"India RCT, business owners; 95% CI -6.6 to 7.3; Holm p = 0.92",Causal (completed RCT)
+Experiment,Cash-shortfall incidence: relative uplift,(treatment - control) / control,1.9543077346545603,%,"India RCT, business owners",Causal (completed RCT)
+Experiment,Business profit: absolute effect of microcredit access,treatment - control,96.43464430755168,USD PPP per fortnight,"India RCT, business owners; 95% CI 3.7 to 189.2; Holm p = 0.12",Causal (completed RCT)
+Experiment,Business profit: relative uplift,(treatment - control) / control,109.1970554560517,%,"India RCT, business owners",Causal (completed RCT)
+Alerts trial,Cash-flow shortage incidence (primary),firms with at least one shortage in follow-up / firms,,,Proposed trial only,Needs the proposed trial
+Alerts trial,On-time payment rate (primary),invoices paid by due date / invoices due,,,Proposed trial only,Needs the proposed trial
+Alerts trial,Average payment delay,mean(days paid after due date),,,Proposed trial only,Needs the proposed trial
+Alerts trial,Outstanding receivables,open invoice value,,,Proposed trial only,Needs the proposed trial
+Alerts trial,Financial preparedness,index fixed before launch,,,Proposed trial only,Needs the proposed trial
+Alerts trial,Forecast accuracy,1 - WAPE,,,Proposed trial only,Needs the proposed trial
+Alerts trial,Alert opt-out rate,opt-outs / firms alerted,,,Proposed trial only,Needs the proposed trial
+Alerts trial,Intervention cost,total cost / firms treated,,,Proposed trial only,Needs the proposed trial
+Alerts trial,Net benefit per firm,effect x value of a shortage avoided - cost,,,Proposed trial only,Needs the proposed trial
+Alerts trial,Complaints,complaints / firms,,,Proposed trial only,Needs the proposed trial

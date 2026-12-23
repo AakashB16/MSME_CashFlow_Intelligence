@@ -1,0 +1,28 @@
+table,field,description,type,required
+assignment,unit_id,Pseudonymous firm ID,text,Yes
+assignment,arm,"A, B or C",text,Yes
+assignment,stratum,Sector x size stratum,text,Yes
+assignment,cluster_id,"Adviser or accountant, if randomised by cluster",text,If clustered
+assignment,randomised_at,Timestamp of assignment,datetime,Yes
+consent,consented_at,Consent timestamp; must precede assignment,datetime,Yes
+baseline,sector,Sector,text,Yes
+baseline,size_class,"Micro, small or medium",text,Yes
+baseline,baseline_shortage_days,Shortage days in the baseline month,integer,Yes
+baseline,baseline_on_time_rate,On-time share in the baseline month,decimal,Yes
+bank,date,Calendar date,date,Yes
+bank,closing_balance,End-of-day balance,decimal,Yes
+bank,committed_payments_7d,Payments due in the next 7 days,decimal,Yes
+invoice,invoice_id,Invoice ID,text,Yes
+invoice,amount,Invoice value,decimal,Yes
+invoice,issue_date,Issue date,date,Yes
+invoice,due_date,Due date,date,Yes
+invoice,paid_date,Payment date; blank if unpaid,date,Yes
+alert,sent_at,Alert timestamp,datetime,"Arms B, C"
+alert,score,Predicted probability,decimal,"All arms, hidden in A"
+alert,opened,Opened or not,boolean,"Arms B, C"
+alert,opt_out_at,Opt-out timestamp,datetime,"Arms B, C"
+cost,cost_per_firm,Delivery and support cost,decimal,Yes
+feedback,complaint_at,Complaint timestamp and category,datetime,Yes
+analysis file,period,Follow-up month 1-6,integer,For GEE
+analysis file,shortage,1 if any shortage day in the period,0/1,Yes
+analysis file,on_time_rate,Share of invoices paid on time,decimal,Yes

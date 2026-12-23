@@ -1,0 +1,37 @@
+feature,formula,source_columns,interpretation,source_dataset,missing_pct
+current_ratio,current_assets / current_liabilities,"current_assets, current_liabilities",Short-term obligations covered by short-term assets,US public companies,0.0
+quick_ratio,(current_assets - inventory) / current_liabilities,"current_assets, inventory, current_liabilities",Liquidity without relying on selling stock,US public companies,0.0
+working_capital,current_assets - current_liabilities,"current_assets, current_liabilities",Funds available for day-to-day operations (USD m),US public companies,0.0
+wc_to_assets,working_capital / total_assets,"current_assets, current_liabilities, total_assets",Liquidity relative to size (Altman X1),US public companies,0.0
+debt_to_equity,total_liabilities / (total_assets - total_liabilities),"total_liabilities, total_assets",Leverage; missing when book equity <= 0,US public companies,9.91
+debt_to_assets,total_liabilities / total_assets,"total_liabilities, total_assets",Share of assets financed by creditors,US public companies,0.0
+negative_equity,1 if total_liabilities > total_assets,"total_liabilities, total_assets",Balance-sheet insolvency flag,US public companies,0.0
+ltd_to_assets,long_term_debt / total_assets,"long_term_debt, total_assets",Long-term borrowing burden,US public companies,0.0
+roa,net_income / total_assets,"net_income, total_assets",Profit per unit of assets,US public companies,0.0
+roe,net_income / (total_assets - total_liabilities),"net_income, total_assets, total_liabilities",Return to owners; missing when book equity <= 0,US public companies,9.91
+ebit_to_assets,ebit / total_assets,"ebit, total_assets",Operating earning power (Altman X3),US public companies,0.0
+gross_margin,gross_profit / net_sales,"gross_profit, net_sales",Pricing and production margin,US public companies,0.02
+operating_margin,ebit / net_sales,"ebit, net_sales",Operating profit per unit of sales,US public companies,0.02
+net_margin,net_income / net_sales,"net_income, net_sales",Bottom-line profit per unit of sales,US public companies,0.02
+re_to_assets,retained_earnings / total_assets,"retained_earnings, total_assets",Accumulated profitability (Altman X2),US public companies,0.0
+mv_to_liabilities,market_value / total_liabilities,"market_value, total_liabilities",Market cushion over debts (Altman X4),US public companies,0.0
+asset_turnover,net_sales / total_assets,"net_sales, total_assets",Sales generated per unit of assets (Altman X5),US public companies,0.0
+ebitda_to_liabilities,ebitda / total_liabilities,"ebitda, total_liabilities",Earnings capacity to service debts (EBITDA is not cash flow),US public companies,0.0
+receivables_turnover,net_sales / receivables,"net_sales, receivables",How often receivables are collected per year,US public companies,2.8
+days_sales_outstanding,365 * receivables / net_sales,"receivables, net_sales",Average days to collect; closing balances,US public companies,0.02
+days_inventory,365 * inventory / cogs,"inventory, cogs",Average days stock is held; closing balances,US public companies,0.4
+operating_cycle,days_sales_outstanding + days_inventory,"receivables, net_sales, inventory, cogs",Days from stock purchase to cash collection,US public companies,0.41
+log_assets,ln(total_assets),total_assets,Size,US public companies,0.0
+revenue_growth,net_sales[t] / net_sales[t-1] - 1,net_sales,Year-on-year growth; missing after a gap year,US public companies,12.44
+asset_growth,total_assets[t] / total_assets[t-1] - 1,total_assets,Expansion or contraction,US public companies,12.43
+liabilities_growth,total_liabilities[t] / total_liabilities[t-1] - 1,total_liabilities,Debt growth,US public companies,12.43
+current_ratio_change,current_ratio[t] - current_ratio[t-1],"current_assets, current_liabilities",Liquidity trend,US public companies,12.43
+roa_change,roa[t] - roa[t-1],"net_income, total_assets",Profitability trend,US public companies,12.43
+debt_to_assets_change,debt_to_assets[t] - debt_to_assets[t-1],"total_liabilities, total_assets",Solvency trend,US public companies,12.43
+roa_volatility_3y,std(roa[t-2..t]),"net_income, total_assets",Earnings instability; needs 3 consecutive years,US public companies,23.43
+loss_years_3y,count(net_income<0 in t-2..t),net_income,Persistence of losses; uses the years available up to t,US public companies,0.0
+altman_z,1.2*X1 + 1.4*X2 + 3.3*X3 + 0.6*X4 + 1.0*X5,see components,"1968 Altman Z-score, used as the benchmark model",US public companies,0.0
+Interest Coverage Ratio (US data),NOT COMPUTED,,no interest expense column. The Polish data supply it directly as X27 (operating profit / financial expenses).,,
+Operating Cash Flow,NOT COMPUTED,,no dataset contains a cash-flow statement. EBITDA is reported as EBITDA and is never relabelled as cash flow.,,
+Accounts Payable Turnover / DPO,NOT COMPUTED,,no dataset separates trade payables from other short-term liabilities.,,
+Cash Conversion Cycle,NOT COMPUTED,,"needs DPO, which is unavailable. The operating cycle (DSO + days inventory) is reported instead.",,

@@ -1,0 +1,158 @@
+[
+ {
+  "dataset": "SBA National",
+  "check": "rows",
+  "observed": 899164,
+  "expected": 899164,
+  "passed": true,
+  "note": "Li, Mickel & Taylor (2018)"
+ },
+ {
+  "dataset": "SBA National",
+  "check": "variables",
+  "observed": 27,
+  "expected": 27,
+  "passed": true,
+  "note": "Li, Mickel & Taylor (2018)"
+ },
+ {
+  "dataset": "SBA National",
+  "check": "duplicate loan numbers",
+  "observed": 0,
+  "expected": 0,
+  "passed": true,
+  "note": ""
+ },
+ {
+  "dataset": "US public companies",
+  "check": "firm-years",
+  "observed": 78682,
+  "expected": 78682,
+  "passed": true,
+  "note": "Lombardo et al. (2022)"
+ },
+ {
+  "dataset": "US public companies",
+  "check": "firms",
+  "observed": 8971,
+  "expected": 8262,
+  "passed": false,
+  "note": "Paper says 8,262; file has more distinct IDs"
+ },
+ {
+  "dataset": "US public companies",
+  "check": "missing cells",
+  "observed": 0,
+  "expected": 0,
+  "passed": true,
+  "note": "Authors state none"
+ },
+ {
+  "dataset": "Polish companies",
+  "check": "file 1: rows, bankrupt",
+  "observed": [
+   7027,
+   271
+  ],
+  "expected": [
+   7027,
+   271
+  ],
+  "passed": true,
+  "note": "UCI page 365"
+ },
+ {
+  "dataset": "Polish companies",
+  "check": "file 2: rows, bankrupt",
+  "observed": [
+   10173,
+   400
+  ],
+  "expected": [
+   10173,
+   400
+  ],
+  "passed": true,
+  "note": "UCI page 365"
+ },
+ {
+  "dataset": "Polish companies",
+  "check": "file 3: rows, bankrupt",
+  "observed": [
+   10503,
+   495
+  ],
+  "expected": [
+   10503,
+   495
+  ],
+  "passed": true,
+  "note": "UCI page 365"
+ },
+ {
+  "dataset": "Polish companies",
+  "check": "file 4: rows, bankrupt",
+  "observed": [
+   9792,
+   515
+  ],
+  "expected": [
+   9792,
+   515
+  ],
+  "passed": true,
+  "note": "UCI page 365"
+ },
+ {
+  "dataset": "Polish companies",
+  "check": "file 5: rows, bankrupt",
+  "observed": [
+   5910,
+   410
+  ],
+  "expected": [
+   5910,
+   410
+  ],
+  "passed": true,
+  "note": "UCI page 365"
+ },
+ {
+  "dataset": "Online Retail II",
+  "check": "rows",
+  "observed": 1067371,
+  "expected": 1067371,
+  "passed": true,
+  "note": "UCI page 502"
+ },
+ {
+  "dataset": "Microcredit RCTs",
+  "check": "rows",
+  "observed": 40267,
+  "expected": 40267,
+  "passed": true,
+  "note": "baggr documentation"
+ },
+ {
+  "dataset": "Microcredit RCTs",
+  "check": "India neighbourhoods",
+  "observed": 104,
+  "expected": 104,
+  "passed": true,
+  "note": "Banerjee et al. (2015)"
+ },
+ {
+  "dataset": "Microcredit RCTs",
+  "check": "India expenses N, control mean (Rs)",
+  "observed": [
+   6685,
+   4055
+  ],
+  "expected": [
+   6685,
+   4055
+  ],
+  "passed": true,
+  "note": "Banerjee et al. (2015) Table 3"
+ }
+]

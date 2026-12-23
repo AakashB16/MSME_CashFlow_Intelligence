@@ -1,0 +1,21 @@
+baseline,relative_reduction,power,alpha,design,per_arm,total
+0.18682505399568033,0.15,0.8,0.0125,Firm-level randomisation,4770,14310
+0.18682505399568033,0.15,0.8,0.0125,"Cluster randomisation, 20 firms each",17080,51240
+0.18682505399568033,0.15,0.9,0.0125,Firm-level randomisation,6109,18327
+0.18682505399568033,0.15,0.9,0.0125,"Cluster randomisation, 20 firms each",21877,65631
+0.18682505399568033,0.2,0.8,0.0125,Firm-level randomisation,2623,7869
+0.18682505399568033,0.2,0.8,0.0125,"Cluster randomisation, 20 firms each",9390,28170
+0.18682505399568033,0.2,0.9,0.0125,Firm-level randomisation,3359,10077
+0.18682505399568033,0.2,0.9,0.0125,"Cluster randomisation, 20 firms each",12027,36081
+0.18682505399568033,0.25,0.8,0.0125,Firm-level randomisation,1639,4917
+0.18682505399568033,0.25,0.8,0.0125,"Cluster randomisation, 20 firms each",5867,17601
+0.18682505399568033,0.25,0.9,0.0125,Firm-level randomisation,2099,6297
+0.18682505399568033,0.25,0.9,0.0125,"Cluster randomisation, 20 firms each",7515,22545
+0.18682505399568033,0.3,0.8,0.0125,Firm-level randomisation,1110,3330
+0.18682505399568033,0.3,0.8,0.0125,"Cluster randomisation, 20 firms each",3973,11919
+0.18682505399568033,0.3,0.9,0.0125,Firm-level randomisation,1421,4263
+0.18682505399568033,0.3,0.9,0.0125,"Cluster randomisation, 20 firms each",5088,15264
+0.18682505399568033,0.4,0.8,0.0125,Firm-level randomisation,591,1773
+0.18682505399568033,0.4,0.8,0.0125,"Cluster randomisation, 20 firms each",2116,6348
+0.18682505399568033,0.4,0.9,0.0125,Firm-level randomisation,757,2271
+0.18682505399568033,0.4,0.9,0.0125,"Cluster randomisation, 20 firms each",2710,8130

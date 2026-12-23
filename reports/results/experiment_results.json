@@ -1,0 +1,1276 @@
+{
+ "countries": [
+  {
+   "population": "All households",
+   "country": "Bosnia",
+   "outcome": "profit_ppp",
+   "n": 329,
+   "clusters": null,
+   "control_mean": 415.72929383458643,
+   "effect": 15.748728206229888,
+   "se": 62.18368485139001,
+   "ci": [
+    -106.58182148214921,
+    138.079277894609
+   ],
+   "p": 0.8002253550396443,
+   "relative_effect": 0.037882171017989685,
+   "errors": "HC2 robust"
+  },
+  {
+   "population": "All households",
+   "country": "Bosnia",
+   "outcome": "revenue_ppp",
+   "n": 336,
+   "clusters": null,
+   "control_mean": 637.2381078260869,
+   "effect": 101.32893944664038,
+   "se": 113.90976358085778,
+   "ci": [
+    -122.74204099127526,
+    325.399919884556
+   ],
+   "p": 0.3743454098150716,
+   "relative_effect": 0.15901268019315437,
+   "errors": "HC2 robust"
+  },
+  {
+   "population": "All households",
+   "country": "Bosnia",
+   "outcome": "expense_ppp",
+   "n": 335,
+   "clusters": null,
+   "control_mean": 236.14524834782608,
+   "effect": 49.566445459280565,
+   "se": 69.90265711705398,
+   "ci": [
+    -87.94001118866893,
+    187.07290210723008
+   ],
+   "p": 0.4787721270154778,
+   "relative_effect": 0.20989812755526008,
+   "errors": "HC2 robust"
+  },
+  {
+   "population": "All households",
+   "country": "Bosnia",
+   "outcome": "cash_shortfall",
+   "n": 335,
+   "clusters": null,
+   "control_mean": 0.007246376811594203,
+   "effect": 0.007982049584344886,
+   "se": 0.011358822179747922,
+   "ci": [
+    -0.014362042243463751,
+    0.030326141412153524
+   ],
+   "p": 0.4827224121631491,
+   "relative_effect": 1.1015228426395942,
+   "errors": "HC2 robust"
+  },
+  {
+   "population": "All households",
+   "country": "Ethiopia",
+   "outcome": "profit_ppp",
+   "n": 3113,
+   "clusters": 66,
+   "control_mean": 13.002464737465067,
+   "effect": 7.288577598419395,
+   "se": 7.781536969529603,
+   "ci": [
+    -8.252224868982008,
+    22.8293800658208
+   ],
+   "p": 0.3524057057121012,
+   "relative_effect": 0.5605535370088888,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "All households",
+   "country": "Ethiopia",
+   "outcome": "revenue_ppp",
+   "n": 3113,
+   "clusters": 66,
+   "control_mean": 25.84122566579392,
+   "effect": 10.846153994438172,
+   "se": 8.612933631207964,
+   "ci": [
+    -6.355062262911648,
+    28.047370251787992
+   ],
+   "p": 0.21243017092156913,
+   "relative_effect": 0.4197228929738904,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "All households",
+   "country": "Ethiopia",
+   "outcome": "expense_ppp",
+   "n": 3113,
+   "clusters": 66,
+   "control_mean": 12.838760923379175,
+   "effect": 3.5575764032286417,
+   "se": 2.6776691726581734,
+   "ci": [
+    -1.7900982076196499,
+    8.905251014076933
+   ],
+   "p": 0.18862253812319063,
+   "relative_effect": 0.2770965535116674,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "All households",
+   "country": "Ethiopia",
+   "outcome": "cash_shortfall",
+   "n": 3113,
+   "clusters": 66,
+   "control_mean": 0.23706614276358873,
+   "effect": 0.028381524323422686,
+   "se": 0.023395781335768313,
+   "ci": [
+    -0.018343077478690326,
+    0.0751061261255357
+   ],
+   "p": 0.22948012490237338,
+   "relative_effect": 0.11971985536427195,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "All households",
+   "country": "India",
+   "outcome": "profit_ppp",
+   "n": 6239,
+   "clusters": 104,
+   "control_mean": 32.28090126688483,
+   "effect": 18.466920188846903,
+   "se": 13.691216722274595,
+   "ci": [
+    -8.686379034763068,
+    45.620219412456876
+   ],
+   "p": 0.18035440013962115,
+   "relative_effect": 0.5720695353630377,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "All households",
+   "country": "India",
+   "outcome": "revenue_ppp",
+   "n": 6608,
+   "clusters": 104,
+   "control_mean": 210.4560685227345,
+   "effect": 26.852274182433945,
+   "se": 49.85338769038097,
+   "ci": [
+    -72.02016211938903,
+    125.72471048425692
+   ],
+   "p": 0.5913079206736068,
+   "relative_effect": 0.12759087619054915,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "All households",
+   "country": "India",
+   "outcome": "expense_ppp",
+   "n": 6685,
+   "clusters": 104,
+   "control_mean": 175.74679048181682,
+   "effect": 7.810649014525874,
+   "se": 43.42537837719955,
+   "ci": [
+    -78.31334689419454,
+    93.9346449232463
+   ],
+   "p": 0.857612958261465,
+   "relative_effect": 0.0444426267649763,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "All households",
+   "country": "India",
+   "outcome": "cash_shortfall",
+   "n": 6608,
+   "clusters": 104,
+   "control_mean": 0.06104928457869634,
+   "effect": 0.0045008164897412835,
+   "se": 0.011314298115919542,
+   "ci": [
+    -0.017938425286839817,
+    0.026940058266322384
+   ],
+   "p": 0.6916016163433757,
+   "relative_effect": 0.07372431177206425,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "All households",
+   "country": "Mexico",
+   "outcome": "profit_ppp",
+   "n": 16005,
+   "clusters": 238,
+   "control_mean": 14.93205483729662,
+   "effect": -4.800493433678395,
+   "se": 6.393051456723923,
+   "ci": [
+    -17.39495830316992,
+    7.79397143581313
+   ],
+   "p": 0.4534623445854376,
+   "relative_effect": -0.32148913769643656,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "All households",
+   "country": "Mexico",
+   "outcome": "revenue_ppp",
+   "n": 16095,
+   "clusters": 238,
+   "control_mean": 46.22038860609832,
+   "effect": 9.64111734303319,
+   "se": 4.52663088202622,
+   "ci": [
+    0.7235458192073345,
+    18.558688866859047
+   ],
+   "p": 0.034213427268777886,
+   "relative_effect": 0.20859014027764236,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "All households",
+   "country": "Mexico",
+   "outcome": "expense_ppp",
+   "n": 16195,
+   "clusters": 238,
+   "control_mean": 33.61102659377317,
+   "effect": 13.021027269947357,
+   "se": 6.922847008668769,
+   "ci": [
+    -0.6171475574805161,
+    26.65920209737523
+   ],
+   "p": 0.061214694217563294,
+   "relative_effect": 0.38740343838113095,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "All households",
+   "country": "Mexico",
+   "outcome": "cash_shortfall",
+   "n": 16005,
+   "clusters": 238,
+   "control_mean": 0.044180225281602,
+   "effect": -0.0016349975835358698,
+   "se": 0.0036245551548087693,
+   "ci": [
+    -0.008775458265541103,
+    0.005505463098469364
+   ],
+   "p": 0.6523377352512578,
+   "relative_effect": -0.03700745238654844,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "All households",
+   "country": "Mongolia",
+   "outcome": "profit_ppp",
+   "n": 961,
+   "clusters": 39,
+   "control_mean": -0.6783097820461537,
+   "effect": -0.34114979055726985,
+   "se": 0.25192609357540935,
+   "ci": [
+    -0.8511475041284693,
+    0.16884792301392954
+   ],
+   "p": 0.18368198556612916,
+   "relative_effect": 0.5029409859432887,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "All households",
+   "country": "Mongolia",
+   "outcome": "revenue_ppp",
+   "n": 961,
+   "clusters": 39,
+   "control_mean": 1.0562378234423078,
+   "effect": -0.06965787071762888,
+   "se": 0.32385207800095944,
+   "ci": [
+    -0.725262127393535,
+    0.5859463859582773
+   ],
+   "p": 0.830846125683094,
+   "relative_effect": -0.06594904023661262,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "All households",
+   "country": "Mongolia",
+   "outcome": "expense_ppp",
+   "n": 961,
+   "clusters": 39,
+   "control_mean": 1.7345476054884614,
+   "effect": 0.2714919198396408,
+   "se": 0.47230781945090905,
+   "ci": [
+    -0.6846452734267676,
+    1.2276291131060493
+   ],
+   "p": 0.5688010049111033,
+   "relative_effect": 0.15652030476453063,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "All households",
+   "country": "Mongolia",
+   "outcome": "cash_shortfall",
+   "n": 961,
+   "clusters": 39,
+   "control_mean": 0.16153846153846155,
+   "effect": 0.019631295950839497,
+   "se": 0.03910007801015799,
+   "ci": [
+    -0.05952267378142706,
+    0.09878526568310605
+   ],
+   "p": 0.6185095329386202,
+   "relative_effect": 0.12152707017186355,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "All households",
+   "country": "Morocco",
+   "outcome": "profit_ppp",
+   "n": 5498,
+   "clusters": 229,
+   "control_mean": 81.0508864625066,
+   "effect": 17.544330413500642,
+   "se": 16.433140874125733,
+   "ci": [
+    -14.83591152623067,
+    49.92457235323195
+   ],
+   "p": 0.2868215972129905,
+   "relative_effect": 0.21646068512299974,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "All households",
+   "country": "Morocco",
+   "outcome": "revenue_ppp",
+   "n": 5498,
+   "clusters": 229,
+   "control_mean": 312.56018369108295,
+   "effect": 65.45814124948882,
+   "se": 40.000999838546996,
+   "ci": [
+    -13.36075664255604,
+    144.2770391415337
+   ],
+   "p": 0.10313284051887275,
+   "relative_effect": 0.2094257191574471,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "All households",
+   "country": "Morocco",
+   "outcome": "expense_ppp",
+   "n": 5498,
+   "clusters": 229,
+   "control_mean": 183.73156038093745,
+   "effect": 31.84128779835192,
+   "se": 24.474989308873045,
+   "ci": [
+    -16.384798825262507,
+    80.06737442196635
+   ],
+   "p": 0.19458111335496386,
+   "relative_effect": 0.1733033112674502,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "All households",
+   "country": "Morocco",
+   "outcome": "cash_shortfall",
+   "n": 5498,
+   "clusters": 229,
+   "control_mean": 0.23362131029517638,
+   "effect": -0.01450366323635275,
+   "se": 0.020383715635367863,
+   "ci": [
+    -0.05466820931793132,
+    0.025660882845225823
+   ],
+   "p": 0.4774820574474915,
+   "relative_effect": -0.06208193601015091,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "All households",
+   "country": "Philippines",
+   "outcome": "profit_ppp",
+   "n": 996,
+   "clusters": null,
+   "control_mean": 417.2230651485149,
+   "effect": 85.97970416634692,
+   "se": 60.59276000453364,
+   "ci": [
+    -32.924706540135944,
+    204.8841148728298
+   ],
+   "p": 0.1562193410568415,
+   "relative_effect": 0.20607610496256135,
+   "errors": "HC2 robust"
+  },
+  {
+   "population": "All households",
+   "country": "Philippines",
+   "outcome": "revenue_ppp",
+   "n": 1007,
+   "clusters": null,
+   "control_mean": 1682.0023128955227,
+   "effect": -63.17088703944264,
+   "se": 186.58081626390873,
+   "ci": [
+    -429.30350720145094,
+    302.9617331225657
+   ],
+   "p": 0.735003517264432,
+   "relative_effect": -0.03755695610828003,
+   "errors": "HC2 robust"
+  },
+  {
+   "population": "All households",
+   "country": "Philippines",
+   "outcome": "expense_ppp",
+   "n": 1014,
+   "clusters": null,
+   "control_mean": 1212.8190774384236,
+   "effect": -56.35391209193874,
+   "se": 157.59948709497553,
+   "ci": [
+    -365.61310100974873,
+    252.90527682587123
+   ],
+   "p": 0.7207346406904309,
+   "relative_effect": -0.04646522563857007,
+   "errors": "HC2 robust"
+  },
+  {
+   "population": "All households",
+   "country": "Philippines",
+   "outcome": "cash_shortfall",
+   "n": 999,
+   "clusters": null,
+   "control_mean": 0.09045226130653267,
+   "effect": 0.09329773869346802,
+   "se": 0.02456064738937782,
+   "ci": [
+    0.045101244733002296,
+    0.14149423265393374
+   ],
+   "p": 0.0001542770878358645,
+   "relative_effect": 1.031458333333341,
+   "errors": "HC2 robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Bosnia",
+   "outcome": "profit_ppp",
+   "n": 251,
+   "clusters": null,
+   "control_mean": 457.28161663366353,
+   "effect": -2.005571833663346,
+   "se": 78.29492863479034,
+   "ci": [
+    -156.2103203291531,
+    152.1991766618264
+   ],
+   "p": 0.9795844572504193,
+   "relative_effect": -0.004385857118918571,
+   "errors": "HC2 robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Bosnia",
+   "outcome": "revenue_ppp",
+   "n": 257,
+   "clusters": null,
+   "control_mean": 715.8465462857143,
+   "effect": 89.64956950375951,
+   "se": 143.6611322314844,
+   "ci": [
+    -193.26381667630335,
+    372.56295568382234
+   ],
+   "p": 0.5331624793194023,
+   "relative_effect": 0.12523573658198228,
+   "errors": "HC2 robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Bosnia",
+   "outcome": "expense_ppp",
+   "n": 257,
+   "clusters": null,
+   "control_mean": 281.96039725714286,
+   "effect": 36.639962742857264,
+   "se": 89.52600821660637,
+   "ci": [
+    -139.66455151457245,
+    212.94447700028695
+   ],
+   "p": 0.6826879160566542,
+   "relative_effect": 0.12994719506456884,
+   "errors": "HC2 robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Bosnia",
+   "outcome": "cash_shortfall",
+   "n": 257,
+   "clusters": null,
+   "control_mean": 0.009523809523809525,
+   "effect": -0.009523809523809526,
+   "se": 0.009523809523809525,
+   "ci": [
+    -0.02827914828428453,
+    0.009231529236665476
+   ],
+   "p": 0.3182584817586554,
+   "relative_effect": -1.0000000000000002,
+   "errors": "HC2 robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Ethiopia",
+   "outcome": "profit_ppp",
+   "n": 482,
+   "clusters": 62,
+   "control_mean": 34.76600831168079,
+   "effect": 37.67203620191271,
+   "se": 47.20280146765456,
+   "ci": [
+    -56.715798890643065,
+    132.05987129446848
+   ],
+   "p": 0.4279149710080323,
+   "relative_effect": 1.0835881952330875,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Ethiopia",
+   "outcome": "revenue_ppp",
+   "n": 482,
+   "clusters": 62,
+   "control_mean": 66.52717415840978,
+   "effect": 42.95115296240902,
+   "se": 48.31641488389919,
+   "ci": [
+    -53.66348978183631,
+    139.56579570665434
+   ],
+   "p": 0.3775191060884815,
+   "relative_effect": 0.6456181779213527,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Ethiopia",
+   "outcome": "expense_ppp",
+   "n": 482,
+   "clusters": 62,
+   "control_mean": 31.761165851528382,
+   "effect": 5.2791167571672615,
+   "se": 10.520577949736596,
+   "ci": [
+    -15.758079038903738,
+    26.316312553238262
+   ],
+   "p": 0.6176218986694122,
+   "relative_effect": 0.16621294009940207,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Ethiopia",
+   "outcome": "cash_shortfall",
+   "n": 482,
+   "clusters": 62,
+   "control_mean": 0.29694323144104806,
+   "effect": 0.023214871325750275,
+   "se": 0.047567977022971566,
+   "ci": [
+    -0.07190317741988102,
+    0.11833292007138156
+   ],
+   "p": 0.627274232744608,
+   "relative_effect": 0.0781794931411296,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "India",
+   "outcome": "profit_ppp",
+   "n": 1624,
+   "clusters": 103,
+   "control_mean": 88.31249515364773,
+   "effect": 96.43464430755168,
+   "se": 46.74761396181278,
+   "ci": [
+    3.7109736651681686,
+    189.15831494993517
+   ],
+   "p": 0.04166465025679378,
+   "relative_effect": 1.091970554560517,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "India",
+   "outcome": "revenue_ppp",
+   "n": 1955,
+   "clusters": 103,
+   "control_mean": 628.5729554902808,
+   "effect": 131.97984585082685,
+   "se": 153.95719585569216,
+   "ci": [
+    -173.3935221505751,
+    437.3532138522288
+   ],
+   "p": 0.39331627977942557,
+   "relative_effect": 0.20996742653028055,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "India",
+   "outcome": "expense_ppp",
+   "n": 2020,
+   "clusters": 103,
+   "control_mean": 534.1342681066021,
+   "effect": 40.03709799364951,
+   "se": 135.00891519064928,
+   "ci": [
+    -227.7524451507212,
+    307.82664113802025
+   ],
+   "p": 0.7674119288086139,
+   "relative_effect": 0.0749569918731725,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "India",
+   "outcome": "cash_shortfall",
+   "n": 1955,
+   "clusters": 103,
+   "control_mean": 0.18682505399568033,
+   "effect": 0.0036511364805101396,
+   "se": 0.034969794024921015,
+   "ci": [
+    -0.0657112841608412,
+    0.07301355712186149
+   ],
+   "p": 0.9170503703706104,
+   "relative_effect": 0.019543077346545604,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Mexico",
+   "outcome": "profit_ppp",
+   "n": 3103,
+   "clusters": 236,
+   "control_mean": 43.941064718750006,
+   "effect": -27.40191641535681,
+   "se": 31.358924346804265,
+   "ci": [
+    -89.1824488129001,
+    34.37861598218649
+   ],
+   "p": 0.38311076848769826,
+   "relative_effect": -0.6236061094729047,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Mexico",
+   "outcome": "revenue_ppp",
+   "n": 3152,
+   "clusters": 236,
+   "control_mean": 145.85947082309582,
+   "effect": 31.951882982678487,
+   "se": 18.242547554903265,
+   "ci": [
+    -3.987943516640822,
+    67.8917094819978
+   ],
+   "p": 0.08116380167330302,
+   "relative_effect": 0.21905936448536142,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Mexico",
+   "outcome": "expense_ppp",
+   "n": 3207,
+   "clusters": 236,
+   "control_mean": 106.60528520871144,
+   "effect": 52.25840452745329,
+   "se": 33.687728695301494,
+   "ci": [
+    -14.110128750118115,
+    118.62693780502468
+   ],
+   "p": 0.12218520181555183,
+   "relative_effect": 0.49020463127266134,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Mexico",
+   "outcome": "cash_shortfall",
+   "n": 3103,
+   "clusters": 236,
+   "control_mean": 0.11875,
+   "effect": -0.00032019294743833825,
+   "se": 0.012471377645498244,
+   "ci": [
+    -0.024890179537179917,
+    0.024249793642303237
+   ],
+   "p": 0.979538971220493,
+   "relative_effect": -0.002696361662638638,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Mongolia",
+   "outcome": "profit_ppp",
+   "n": 576,
+   "clusters": 39,
+   "control_mean": -0.7337616386114649,
+   "effect": -0.6448235383217102,
+   "se": 0.3500406124323735,
+   "ci": [
+    -1.3534437112619786,
+    0.06379663461855822
+   ],
+   "p": 0.07326858490994904,
+   "relative_effect": 0.8787915644403858,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Mongolia",
+   "outcome": "revenue_ppp",
+   "n": 576,
+   "clusters": 39,
+   "control_mean": 1.4591076752547771,
+   "effect": -0.04532889038604083,
+   "se": 0.395236060396325,
+   "ci": [
+    -0.8454424644199198,
+    0.7547846836478381
+   ],
+   "p": 0.9092961816916117,
+   "relative_effect": -0.031066172260471373,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Mongolia",
+   "outcome": "expense_ppp",
+   "n": 576,
+   "clusters": 39,
+   "control_mean": 2.192869313866242,
+   "effect": 0.5994946479356689,
+   "se": 0.5640938506448392,
+   "ci": [
+    -0.5424536512083737,
+    1.7414429470797115
+   ],
+   "p": 0.294599638924278,
+   "relative_effect": 0.27338366410841947,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Mongolia",
+   "outcome": "cash_shortfall",
+   "n": 576,
+   "clusters": 39,
+   "control_mean": 0.20382165605095542,
+   "effect": 0.04200173297052444,
+   "se": 0.045720168995189686,
+   "ci": [
+    -0.05055391031640653,
+    0.1345573762574554
+   ],
+   "p": 0.3640630881769789,
+   "relative_effect": 0.2060710023866355,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Morocco",
+   "outcome": "profit_ppp",
+   "n": 645,
+   "clusters": 156,
+   "control_mean": 113.20476051899774,
+   "effect": 70.46958931517464,
+   "se": 55.39722360656983,
+   "ci": [
+    -38.961373293426036,
+    179.9005519237753
+   ],
+   "p": 0.20525056919349766,
+   "relative_effect": 0.6224966952988572,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Morocco",
+   "outcome": "revenue_ppp",
+   "n": 645,
+   "clusters": 156,
+   "control_mean": 610.5571136257131,
+   "effect": 194.01332708985265,
+   "se": 142.94038970351684,
+   "ci": [
+    -88.34927923847764,
+    476.37593341818297
+   ],
+   "p": 0.17665820891988326,
+   "relative_effect": 0.3177644200027906,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Morocco",
+   "outcome": "expense_ppp",
+   "n": 645,
+   "clusters": 156,
+   "control_mean": 442.731376085659,
+   "effect": 114.13322409225958,
+   "se": 114.27960488851184,
+   "ci": [
+    -111.61323674656995,
+    339.8796849310891
+   ],
+   "p": 0.3194873709951212,
+   "relative_effect": 0.2577933940470875,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Morocco",
+   "outcome": "cash_shortfall",
+   "n": 645,
+   "clusters": 156,
+   "control_mean": 0.20155038759689922,
+   "effect": -0.01550387596899218,
+   "se": 0.03836842314627211,
+   "ci": [
+    -0.09129636529101533,
+    0.06028861335303097
+   ],
+   "p": 0.6867115708501672,
+   "relative_effect": -0.0769230769230766,
+   "errors": "cluster-robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Philippines",
+   "outcome": "profit_ppp",
+   "n": 996,
+   "clusters": null,
+   "control_mean": 417.2230651485149,
+   "effect": 85.97970416634692,
+   "se": 60.59276000453364,
+   "ci": [
+    -32.924706540135944,
+    204.8841148728298
+   ],
+   "p": 0.1562193410568415,
+   "relative_effect": 0.20607610496256135,
+   "errors": "HC2 robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Philippines",
+   "outcome": "revenue_ppp",
+   "n": 1007,
+   "clusters": null,
+   "control_mean": 1682.0023128955227,
+   "effect": -63.17088703944264,
+   "se": 186.58081626390873,
+   "ci": [
+    -429.30350720145094,
+    302.9617331225657
+   ],
+   "p": 0.735003517264432,
+   "relative_effect": -0.03755695610828003,
+   "errors": "HC2 robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Philippines",
+   "outcome": "expense_ppp",
+   "n": 1014,
+   "clusters": null,
+   "control_mean": 1212.8190774384236,
+   "effect": -56.35391209193874,
+   "se": 157.59948709497553,
+   "ci": [
+    -365.61310100974873,
+    252.90527682587123
+   ],
+   "p": 0.7207346406904309,
+   "relative_effect": -0.04646522563857007,
+   "errors": "HC2 robust"
+  },
+  {
+   "population": "Business before the trial",
+   "country": "Philippines",
+   "outcome": "cash_shortfall",
+   "n": 999,
+   "clusters": null,
+   "control_mean": 0.09045226130653267,
+   "effect": 0.09329773869346802,
+   "se": 0.02456064738937782,
+   "ci": [
+    0.045101244733002296,
+    0.14149423265393374
+   ],
+   "p": 0.0001542770878358645,
+   "relative_effect": 1.031458333333341,
+   "errors": "HC2 robust"
+  }
+ ],
+ "pooled": {
+  "All households | cash_shortfall": {
+   "effect": 0.012468473850136356,
+   "se": 0.011374135984655002,
+   "ci": [
+    -0.015363034287250528,
+    0.04029998198752324
+   ],
+   "p": 0.31502327145494213,
+   "tau2": 0.00029735676208509195,
+   "i2": 0.6524638177427746,
+   "studies": 7,
+   "p_holm": 1.0
+  },
+  "All households | expense_ppp": {
+   "effect": 1.8690001887033876,
+   "se": 1.5339469754923056,
+   "ci": [
+    -1.8844328446567309,
+    5.622433222063506
+   ],
+   "p": 0.2687929051648518,
+   "tau2": 3.4354494924002474,
+   "i2": 0.15303918422284557,
+   "studies": 7,
+   "p_holm": 1.0
+  },
+  "All households | profit_ppp": {
+   "effect": 0.662122404649139,
+   "se": 2.220619758989868,
+   "ci": [
+    -4.771538400509875,
+    6.095783209808153
+   ],
+   "p": 0.7756292458544265,
+   "tau2": 6.078941747297113,
+   "i2": 0.09273108367413142,
+   "studies": 7,
+   "p_holm": 1.0
+  },
+  "All households | revenue_ppp": {
+   "effect": 5.60753298240938,
+   "se": 3.6255161901811306,
+   "ci": [
+    -3.2637855498628205,
+    14.47885151468158
+   ],
+   "p": 0.17290053485996812,
+   "tau2": 32.044172840429795,
+   "i2": 0.4025265185411236,
+   "studies": 7,
+   "p_holm": 1.0
+  },
+  "Business before the trial | cash_shortfall": {
+   "effect": 0.016007627804563194,
+   "se": 0.014949434123558505,
+   "ci": [
+    -0.02057231972028326,
+    0.05258757532940965
+   ],
+   "p": 0.3254371786928553,
+   "tau2": 0.0007597092843993018,
+   "i2": 0.6354037394635409,
+   "studies": 7,
+   "p_holm": 1.0
+  },
+  "Business before the trial | expense_ppp": {
+   "effect": 0.6314846180617617,
+   "se": 0.4546963424505415,
+   "ci": [
+    -0.48111725095274394,
+    1.7440864870762673
+   ],
+   "p": 0.2142496715751452,
+   "tau2": 0,
+   "i2": 0,
+   "studies": 7,
+   "p_holm": 1.0
+  },
+  "Business before the trial | profit_ppp": {
+   "effect": 19.15706842723251,
+   "se": 16.79185826137788,
+   "ci": [
+    -21.931128555279734,
+    60.24526540974475
+   ],
+   "p": 0.2974116998731001,
+   "tau2": 631.6389499613205,
+   "i2": 0.36107580313883836,
+   "studies": 7,
+   "p_holm": 1.0
+  },
+  "Business before the trial | revenue_ppp": {
+   "effect": 10.025337433551066,
+   "se": 8.966523697659744,
+   "ci": [
+    -11.914955665824856,
+    31.965630532926987
+   ],
+   "p": 0.30628835364019963,
+   "tau2": 131.73546498041324,
+   "i2": 0.13649823380348072,
+   "studies": 7,
+   "p_holm": 1.0
+  }
+ },
+ "published_check": {
+  "expenditures_non_imputed": {
+   "n": 6685,
+   "clusters": 104,
+   "control_mean": 4055.445599081984,
+   "effect": 180.23465512566548,
+   "se": 1002.062451015312,
+   "ci": [
+    -1807.1198747968108,
+    2167.5891850481416
+   ],
+   "p": 0.8576129582614657,
+   "relative_effect": 0.044442626764976095,
+   "errors": "cluster-robust"
+  },
+  "profit_non_imputed": {
+   "n": 6239,
+   "clusters": 104,
+   "control_mean": 744.8980355105416,
+   "effect": 426.1334730673552,
+   "se": 315.9317131778333,
+   "ci": [
+    -200.44256587509324,
+    1052.7095120098038
+   ],
+   "p": 0.18035440013962065,
+   "relative_effect": 0.5720695353630378,
+   "errors": "cluster-robust"
+  },
+  "published": {
+   "expenses": {
+    "n": 6685,
+    "control_mean": 4055,
+    "effect": 255,
+    "se": 1056
+   },
+   "profit": {
+    "n": 6239,
+    "control_mean": 745,
+    "effect": 354,
+    "se": 314
+   },
+   "source": "Banerjee et al. (2015), Table 3, estimates include area-level controls"
+  }
+ },
+ "india_template": {
+  "arms": {
+   "Microcredit access": 1109,
+   "Control": 979
+  },
+  "alpha": 0.05,
+  "checks": {
+   "balance": [],
+   "outcome_missing_by_arm": {
+    "cash_shortfall": {
+     "Control": 0.054136874361593465,
+     "Microcredit access": 0.0721370604147881
+    },
+    "profit_ppp": {
+     "Control": 0.21552604698672115,
+     "Microcredit access": 0.22813345356176737
+    },
+    "revenue_ppp": {
+     "Control": 0.054136874361593465,
+     "Microcredit access": 0.0721370604147881
+    }
+   }
+  },
+  "results": [
+   {
+    "outcome": "cash_shortfall",
+    "kind": "binary",
+    "arm": "Microcredit access",
+    "versus": "Control",
+    "unclustered_test": {
+     "test": "two-proportion z",
+     "statistic": 0.2059917628831591,
+     "p": 0.8367973455976574,
+     "ci": [
+      -0.031232145462837632,
+      0.03825489292744597
+     ]
+    },
+    "primary_estimate": {
+     "n": 1955,
+     "clusters": 103,
+     "control_mean": 0.18682505399568033,
+     "effect": 0.0036511364805101396,
+     "se": 0.034969794024921015,
+     "ci": [
+      -0.0657112841608412,
+      0.07301355712186149
+     ],
+     "p": 0.9170503703706104,
+     "relative_effect": 0.019543077346545604,
+     "errors": "cluster-robust"
+    },
+    "adjusted_estimate": null,
+    "icc": 0.12529732334737717,
+    "p_holm": 0.9170503703706104,
+    "significant_after_correction": false
+   },
+   {
+    "outcome": "profit_ppp",
+    "kind": "continuous",
+    "arm": "Microcredit access",
+    "versus": "Control",
+    "unclustered_test": {
+     "test": "Welch t",
+     "statistic": 2.3294360129653757,
+     "p": 0.019989815959049452,
+     "ci": [
+      15.219247959115634,
+      177.65004065598782
+     ]
+    },
+    "primary_estimate": {
+     "n": 1624,
+     "clusters": 103,
+     "control_mean": 88.31249515364773,
+     "effect": 96.43464430755168,
+     "se": 46.74761396181278,
+     "ci": [
+      3.7109736651681686,
+      189.15831494993517
+     ],
+     "p": 0.04166465025679378,
+     "relative_effect": 1.091970554560517,
+     "errors": "cluster-robust"
+    },
+    "adjusted_estimate": null,
+    "icc": 0.0012600849667418572,
+    "p_holm": 0.12499395077038133,
+    "significant_after_correction": false
+   },
+   {
+    "outcome": "revenue_ppp",
+    "kind": "continuous",
+    "arm": "Microcredit access",
+    "versus": "Control",
+    "unclustered_test": {
+     "test": "Welch t",
+     "statistic": 1.3015539164191092,
+     "p": 0.19322282459222975,
+     "ci": [
+      -66.88749693315265,
+      330.8471886348067
+     ]
+    },
+    "primary_estimate": {
+     "n": 1955,
+     "clusters": 103,
+     "control_mean": 628.5729554902808,
+     "effect": 131.97984585082685,
+     "se": 153.95719585569216,
+     "ci": [
+      -173.3935221505751,
+      437.3532138522288
+     ],
+     "p": 0.39331627977942557,
+     "relative_effect": 0.20996742653028055,
+     "errors": "cluster-robust"
+    },
+    "adjusted_estimate": null,
+    "icc": 0.09228461020831578,
+    "p_holm": 0.7866325595588511,
+    "significant_after_correction": false
+   }
+  ],
+  "omnibus": {
+   "cash_shortfall": {
+    "test": "chi-square",
+    "statistic": 0.04243260637571161,
+    "df": 1,
+    "p": 0.8367973455976575
+   }
+  },
+  "balance_had_business": {
+   "n": 6739,
+   "clusters": 104,
+   "control_mean": 0.30632040050062576,
+   "effect": 0.00669117161340263,
+   "se": 0.021557971001848954,
+   "ci": [
+    -0.03606397930863031,
+    0.04944632253543557
+   ],
+   "p": 0.7568988721775107,
+   "relative_effect": 0.021843702223120334,
+   "errors": "cluster-robust"
+  }
+ },
+ "planning": {
+  "baseline_shortfall": 0.18682505399568033,
+  "baseline_n": 926,
+  "baseline_clusters": 52,
+  "icc": 0.13584778112074586,
+  "alpha_family": 0.05,
+  "alpha_per_test": 0.0125,
+  "comparisons": "2 treatment arms x 2 primary KPIs",
+  "attrition_assumed": 0.15,
+  "recommended": {
+   "power": 0.9,
+   "relative_reduction": 0.25,
+   "per_arm": 2099,
+   "total": 6297
+  }
+ },
+ "mde": {
+  "500": 0.44999999999999996,
+  "1000": 0.32999999999999996,
+  "2000": 0.23999999999999996,
+  "4000": 0.175
+ }
+}
